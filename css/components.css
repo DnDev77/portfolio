@@ -1,0 +1,193 @@
+/* ==========================================================================
+   components.css — peças reutilizadas em mais de uma tela
+   ========================================================================== */
+
+/* ---------- tela (cada <section> ocupa a altura da janela) ---------- */
+.s {
+  position: relative;
+  min-height: 100svh;
+  padding: calc(var(--pad) + 44px) var(--pad) var(--pad);
+  display: flex;
+  flex-direction: column;
+}
+
+.s.l {
+  background: var(--light);
+  color: var(--dark);
+}
+
+.s.d {
+  background: var(--dark);
+  color: var(--ink-on-dark);
+}
+
+.grow {
+  flex: 1;
+}
+
+.gap {
+  flex: 1;
+  min-height: 8vh;
+}
+
+/* ---------- barra fixa (inverte de cor sobre qualquer fundo) ---------- */
+.bar {
+  position: fixed;
+  inset: 0 0 auto 0;
+  z-index: 50;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px var(--pad);
+  color: #fff;
+  mix-blend-mode: difference;
+  pointer-events: none;
+}
+
+.bar > * {
+  pointer-events: auto;
+}
+
+.bar nav {
+  display: flex;
+  gap: clamp(14px, 2.4vw, 40px);
+}
+
+.bar nav a {
+  opacity: .55;
+  transition: opacity .25s;
+}
+
+.bar nav a:hover,
+.bar nav a.on {
+  opacity: 1;
+}
+
+/* ---------- cursor ( ) ---------- */
+.cur {
+  position: fixed;
+  left: 0;
+  top: 0;
+  z-index: 99;
+  display: none;
+  align-items: center;
+  opacity: 0;
+  color: #fff;
+  mix-blend-mode: difference;
+  font-family: var(--mono);
+  font-size: 20px;
+  pointer-events: none;
+}
+
+html.fine .cur {
+  display: flex;
+}
+
+.cur i {
+  display: block;
+  font-style: normal;
+  transition: transform .35s var(--ease);
+}
+
+.cur b {
+  max-width: 0;
+  overflow: hidden;
+  opacity: 0;
+  font-weight: 500;
+  font-size: 12px;
+  letter-spacing: .06em;
+  white-space: nowrap;
+  text-transform: uppercase;
+  transition: max-width .35s var(--ease), opacity .2s, padding .35s;
+}
+
+.cur.on b {
+  max-width: 120px;
+  opacity: 1;
+  padding: 0 8px;
+}
+
+.cur.down i:first-child {
+  transform: translateX(4px);
+}
+
+.cur.down i:last-child {
+  transform: translateX(-4px);
+}
+
+/* ---------- prévia que segue o cursor no índice ---------- */
+.peek {
+  position: fixed;
+  left: 0;
+  top: 0;
+  z-index: 40;
+  width: min(30vw, 420px);
+  aspect-ratio: 16 / 10;
+  border-radius: 8px;
+  overflow: hidden;
+  background: #111;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity .25s;
+}
+
+.peek.on {
+  opacity: 1;
+}
+
+.peek img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* ---------- grade de metadados no pé das telas ---------- */
+.foot {
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  gap: 16px;
+  align-items: end;
+}
+
+.c-1-4   { grid-column: 1 / 5; }
+.c-1-5   { grid-column: 1 / 6; }
+.c-1-7   { grid-column: 1 / 8; }
+.c-5-7   { grid-column: 5 / 8; }
+.c-6-9   { grid-column: 6 / 10; }
+.c-8-10  { grid-column: 8 / 11; }
+.c-8-12  { grid-column: 8 / 13; }
+.c-10-12 { grid-column: 10 / 13; }
+.c-11-12 { grid-column: 11 / 13; }
+.right   { text-align: right; }
+
+/* ---------- link com ( ↗ ) ---------- */
+.lk {
+  display: inline-flex;
+  gap: .9em;
+  align-items: baseline;
+}
+
+.lk u {
+  text-underline-offset: 4px;
+  text-decoration-thickness: 1px;
+}
+
+.lk:hover u {
+  text-decoration-color: var(--acid);
+}
+
+@media (max-width: 820px) {
+  .bar nav,
+  .peek {
+    display: none;
+  }
+
+  .foot {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .foot > * {
+    grid-column: auto;
+    text-align: left;
+  }
+}

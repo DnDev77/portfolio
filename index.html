@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Daniel Angelo — Developer</title>
+  <meta name="description" content="Desenvolvedor fullstack. Do front-end ao banco de dados, com arquitetura pensada pra durar.">
+  <meta name="theme-color" content="#0a0a0a">
+  <link rel="icon" href="assets/icon.svg">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Martian+Mono:wdth,wght@75..112.5,100..800&family=Mona+Sans:wght@400;500&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/sections.css">
+</head>
+<body>
+
+  <!-- barra fixa -->
+  <header class="bar meta">
+    <a href="#hero" data-cur="topo">DNZX SYSTEMS©</a>
+    <nav>
+      <a href="#about">Sobre</a>
+      <a href="#work">Projetos</a>
+      <a href="#principles">Princípios</a>
+      <a href="#contact">Contato</a>
+    </nav>
+    <span id="count">01/13</span>
+  </header>
+
+  <!-- cursor ( ) e prévia do índice -->
+  <div class="cur" aria-hidden="true"><i>(</i><b></b><i>)</i></div>
+  <div class="peek" aria-hidden="true"><img alt=""></div>
+
+  <main>
+
+    <!-- hero -->
+    <section class="s l" id="hero">
+      <h1 class="big" data-focus data-fit="8" data-cap=".27" aria-label="DNZX Systems">
+        <div class="ln spread">(DNZX)</div>
+        <div class="ln">SYSTEMS.</div>
+      </h1>
+
+      <p class="tag" data-rv>Construo sistemas que <em>realmente</em> funcionam.</p>
+
+      <div class="foot meta">
+        <div class="c-1-4">Daniel Angelo<br>Desenvolvedor fullstack</div>
+        <div class="c-5-7">
+          <a class="lk" href="https://www.linkedin.com/in/dnzxdevop/" target="_blank" rel="noopener" data-cur="↗"><span>( ↗ )</span><u>LinkedIn</u></a><br>
+          <a class="lk" href="https://github.com/DnDev77" target="_blank" rel="noopener" data-cur="↗"><span>( ↗ )</span><u>GitHub</u></a>
+        </div>
+        <div class="c-11-12 right"><a href="#about" data-cur="↓">Role a página ↓</a></div>
+      </div>
+    </section>
+
+    <!-- sobre -->
+    <section class="s d" id="about">
+      <h2 class="big" data-focus data-fit="8" data-cap=".1" aria-label="Olá,">
+        <div class="ln">OLÁ,</div>
+      </h2>
+
+      <div class="mid">
+        <p class="body" data-rv>Sou Daniel Angelo, desenvolvedor fullstack. Do front-end ao banco de dados, com arquitetura pensada pra durar — não só telas bonitinhas.</p>
+
+        <div class="lens" aria-hidden="true">
+          <svg class="p" style="--dir:-1" viewBox="0 0 100 360"><path d="M80 22 Q18 180 80 338"/></svg>
+          <span class="core"><span class="num"></span><span class="lab meta"></span></span>
+          <svg class="p" style="--dir:1" viewBox="0 0 100 360"><path d="M20 22 Q82 180 20 338"/></svg>
+        </div>
+      </div>
+
+      <!-- preenchido por js/render.js -->
+      <div class="stack meta" id="stack" data-rv></div>
+    </section>
+
+    <!-- índice de projetos -->
+    <section class="s l" id="work">
+      <h2 class="big" data-focus data-fit="11" data-cap=".24" aria-label="Projetos">
+        <div class="ln">(PROJETOS.)</div>
+      </h2>
+      <div class="gap"></div>
+      <!-- preenchido por js/render.js -->
+      <div class="idx meta" id="idx"></div>
+    </section>
+
+    <!-- uma tela por projeto, gerada por js/render.js a partir de js/data.js -->
+    <div id="projects"></div>
+
+    <!-- princípios -->
+    <section class="s l" id="principles">
+      <h2 class="big" data-focus data-fit="9" data-cap=".2" aria-label="Como eu trabalho">
+        <div class="ln">(COMO EU</div>
+        <div class="ln">TRABALHO.)</div>
+      </h2>
+      <div class="gap"></div>
+      <ol class="pr">
+        <li>
+          <span class="n meta">01</span>
+          <h3><b>PROBLEMA</b> ANTES DA SOLUÇÃO</h3>
+          <p>Entender o problema antes de escrever qualquer linha. Meu código é consequência, não um ponto de partida.</p>
+        </li>
+        <li>
+          <span class="n meta">02</span>
+          <h3><b>ARQUITETURA</b> É DECISÃO</h3>
+          <p>Cada escolha tem impacto futuro. Trabalho pensando em manutenção e longevidade.</p>
+        </li>
+        <li>
+          <span class="n meta">03</span>
+          <h3><b>SIMPLES</b> NÃO É RUIM</h3>
+          <p>Complexidade é só quando necessário. Nada de exibir meu código por aqui.</p>
+        </li>
+        <li>
+          <span class="n meta">04</span>
+          <h3><b>RESPONSABILIDADE</b> TÉCNICA</h3>
+          <p>Segurança e estabilidade não são opcionais no meu trabalho. Qualidade é algo padrão, não um diferencial.</p>
+        </li>
+      </ol>
+    </section>
+
+    <!-- contato -->
+    <section class="s d" id="contact">
+      <h2 class="big" data-focus data-fit="7" data-cap=".3" aria-label="Bora?">
+        <div class="ln spread">(BORA?)</div>
+      </h2>
+
+      <p class="body pitch" data-rv>Bora construir algo que funciona? Projeto, freela ou oportunidade: o caminho mais rápido é pelo LinkedIn.</p>
+
+      <div class="gap"></div>
+
+      <div class="links" data-rv>
+        <a href="https://www.linkedin.com/in/dnzxdevop/" target="_blank" rel="noopener" data-cur="↗"><small>( ↗ )</small>Falar no LinkedIn</a>
+        <a href="https://github.com/DnDev77" target="_blank" rel="noopener" data-cur="↗"><small>( ↗ )</small>Ver GitHub</a>
+      </div>
+
+      <div class="foot meta">
+        <div class="c-1-5">Daniel Angelo × Dnzx Systems</div>
+        <div class="c-6-9 dim">Feito à mão, sem template.</div>
+        <div class="c-10-12 right"><a href="#hero" data-cur="↑">Voltar ao topo ↑</a></div>
+      </div>
+    </section>
+
+  </main>
+
+  <script src="js/data.js"></script>
+  <script src="js/utils.js"></script>
+  <script src="js/render.js"></script>
+  <script src="js/focus.js"></script>
+  <script src="js/cursor.js"></script>
+  <script src="js/scroll.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
