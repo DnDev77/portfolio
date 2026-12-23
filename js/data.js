@@ -16,6 +16,7 @@ App.data = {
   stack: {
     "Linguagens": [["TypeScript", 1], ["Javascript", 1], ["Go", 1], ["Java", 1], ["C#", 2], ["Lua", 2]],
     "Front-end":  [["React", 1], ["Next.js", 1], ["Tailwind", 2], ["CSS", 2], ["Styled Comp.", 2]],
+    "Mobile":     [["Flutter", 2], ["Dart", 2], ["Android", 2], ["iOS", 2]],
     "Back-end":   [["Express", 1], ["Fastify", 1], ["Nest", 1], ["GraphQL", 3]],
     "Dados":      [["MySQL", 2], ["Supabase", 2], ["PostgreSQL", 3]],
     "Infra":      [["PM2", 3], ["Vercel", 3], ["Nginx", 3]],

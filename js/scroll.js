@@ -21,7 +21,10 @@
     if (counter.textContent !== text) counter.textContent = text;
 
     // as telas de projeto (#p-...) contam como "Projetos" na navegação
-    const id = sections[current].id.startsWith("p-") ? "work" : sections[current].id;
+    // e a tela mobile conta como parte do "Sobre"
+    let id = sections[current].id;
+    if (id.startsWith("p-")) id = "work";
+    if (id === "mobile") id = "about";
     navLinks.forEach(a => a.classList.toggle("on", a.getAttribute("href") === "#" + id));
 
     // parênteses se afastam quando a tela "sobre" está centralizada
